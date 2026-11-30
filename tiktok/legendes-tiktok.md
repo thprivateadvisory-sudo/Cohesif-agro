@@ -16,7 +16,7 @@ Une pizza chaude et croustillante en 90 secondes, 24h/24, sans aucun salarié. 6
 Tu veux un business qui tourne même pendant que tu dors ? 😴💸
 
 🍕 Pizza chaude en 90 s
-🍟 Frites fraîches en 3 min
+🍟 Frites chaudes en 3 min
 🍔 Plus de 20 recettes de burgers
 🍦 Glaces servies par un bras robot
 ☕ Café sur seulement 0,6 m²
