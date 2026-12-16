@@ -529,6 +529,13 @@ font-weight:700;line-height:1.18;color:var(--deep);margin-bottom:.8rem;
 .offres{background:var(--offwh)}
 .offres-head{margin-bottom:3rem}
 .offres-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.lieux-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2rem}
+.lieux-grid .ocard{padding:1.8rem}
+.lieux-grid .ocard-desc{margin-bottom:1rem}
+#lieux a:not(.cta){color:var(--mid);font-weight:600;text-decoration:underline}
+.lieux-cta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:2rem}
+@media(max-width:1000px){.lieux-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.lieux-grid{grid-template-columns:1fr}}
 .ocard{
 padding:2.5rem;border-radius:8px;overflow:hidden;
 transition:transform .3s,box-shadow .3s;
@@ -1668,6 +1675,51 @@ nav.scrolled{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur
       <p data-en>Sell 24/7 with no staff. CE-compliant machines with a 12-month warranty, <strong>from €16,590 excl. VAT delivered in France</strong>. Order online with a 30% deposit, or lease.</p>
     </div>
     <a href="boutique.html" class="cta" data-fr>Voir la boutique</a><a href="boutique.html" class="cta" data-en>Visit the shop</a>
+  </div>
+</section>
+
+<!-- OÙ INSTALLER UN DISTRIBUTEUR -->
+<section class="offres sec" id="lieux">
+  <div class="inner">
+    <div class="offres-head">
+      <p class="label" data-fr>Nouveau · 2027</p>
+      <p class="label" data-en>New · 2027</p>
+      <h2 class="heading" data-fr>Où installer un distributeur ?</h2>
+      <h2 class="heading" data-en>Where to install a vending machine?</h2>
+      <p class="subdesc" data-fr>Quatre lieux où un distributeur automatique devient une recette régulière, sans personnel.</p>
+      <p class="subdesc" data-en>Four places where a vending machine becomes a steady source of revenue, with no staff.</p>
+    </div>
+    <div class="lieux-grid">
+      <div class="ocard lt">
+        <h3 class="ocard-title" data-fr>Clubs sportifs</h3>
+        <h3 class="ocard-title" data-en>Sports clubs</h3>
+        <p class="ocard-desc" data-fr>Buvette ouverte à chaque match et entraînement, sans bénévole au comptoir. Inclus dans le <a href="https://cohesifsport.fr/#pack-club-2027">Pack Club 2027</a>.</p>
+        <p class="ocard-desc" data-en>A snack bar open at every match and training session, with no volunteer behind the counter. Part of the <a href="https://cohesifsport.fr/#pack-club-2027">2027 Club Pack</a>.</p>
+      </div>
+      <div class="ocard lt">
+        <h3 class="ocard-title" data-fr>Campings et tourisme</h3>
+        <h3 class="ocard-title" data-en>Campsites and tourism</h3>
+        <p class="ocard-desc" data-fr>Pizzas et glaces 24 h/24 pour les vacanciers. Installation avant le printemps pour être prêt dès l'ouverture de la saison 2027.</p>
+        <p class="ocard-desc" data-en>Pizza and ice cream 24/7 for holidaymakers. Installed before spring, ready for the opening of the 2027 season.</p>
+      </div>
+      <div class="ocard lt">
+        <h3 class="ocard-title" data-fr>Entreprises et zones d'activité</h3>
+        <h3 class="ocard-title" data-en>Businesses and business parks</h3>
+        <p class="ocard-desc" data-fr>Café et repas chauds pour les équipes en horaires décalés, sans cantine ni personnel dédié.</p>
+        <p class="ocard-desc" data-en>Coffee and hot meals for shift teams, with no canteen or dedicated staff.</p>
+      </div>
+      <div class="ocard lt">
+        <h3 class="ocard-title" data-fr>Résidences et lieux de passage</h3>
+        <h3 class="ocard-title" data-en>Residences and high-traffic sites</h3>
+        <p class="ocard-desc" data-fr>Résidences étudiantes, parkings, stations, salles de sport : une vente continue là où passent les clients.</p>
+        <p class="ocard-desc" data-en>Student residences, car parks, service stations, gyms: continuous sales where customers pass by.</p>
+      </div>
+    </div>
+    <div class="lieux-cta">
+      <a href="boutique.html" class="cta" data-fr>Voir les distributeurs</a><a href="boutique.html" class="cta" data-en>See the machines</a>
+      <p class="subdesc" data-fr>Achat avec un acompte de 30 %, ou en mensualités avec <a href="https://cohesifleasing.fr/#offres-2027" target="_blank" rel="noopener noreferrer">Cohesif Leasing</a>, le pôle financement du groupe.</p>
+      <p class="subdesc" data-en>Buy with a 30% deposit, or spread the cost with <a href="https://cohesifleasing.fr/#offres-2027" target="_blank" rel="noopener noreferrer">Cohesif Leasing</a>, the group's financing arm.</p>
+    </div>
   </div>
 </section>
 
