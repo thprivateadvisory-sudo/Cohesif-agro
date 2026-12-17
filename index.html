@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link rel="preconnect" href="https://images.unsplash.com"/>
-<link rel="dns-prefetch" href="https://formspree.io"/>
+<link rel="dns-prefetch" href="https://espace-groupe-cohesif.muddy-fog-dddb.workers.dev"/>
 <link rel="preload" as="image" href="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=75" media="(min-width:769px)"/>
 <link rel="preload" as="image" href="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" media="(max-width:768px)"/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
@@ -1408,6 +1408,7 @@ nav.scrolled{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style>
+  <script src="/cohesif-lien.js" defer></script>
 </head>
 <body>
 
@@ -2152,7 +2153,7 @@ nav.scrolled{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur
         </div>
       </div>
     </div>
-    <form class="cform" action="https://formspree.io/f/mzdnndna" method="POST">
+    <form class="cform" action="https://espace-groupe-cohesif.muddy-fog-dddb.workers.dev/api/public/lead" method="POST">
       <div class="frow">
         <div class="fgroup">
           <label data-fr>Nom</label><label data-en>Name</label>
@@ -2770,7 +2771,7 @@ nav.scrolled{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur
       'Expert disponible : ' + (isAgentAvailable() ? 'OUI (heures ouvrables)' : 'NON — hors horaires') + '\n\n' +
       '— Historique conversation —\n' + (chatLog.length ? chatLog.join('\n') : '(pas de messages précédents)')
     );
-    fetch('https://formspree.io/f/mzdnndna', {
+    fetch('https://espace-groupe-cohesif.muddy-fog-dddb.workers.dev/api/public/lead', {
       method: 'POST',
       body: fd,
       headers: { 'Accept': 'application/json' }
@@ -3232,7 +3233,8 @@ document.querySelectorAll('.faq-q').forEach(function(btn){
         <p>Un conseiller Cohesif Leasing vous contactera<br>sous 24h ouvrées pour étudier votre dossier.</p>
       </div>
 
-      <form id="leasing-form" action="https://formspree.io/f/mzdnndna" method="POST" onsubmit="handleLeasingForm(event)">
+      <form id="leasing-form" action="https://espace-groupe-cohesif.muddy-fog-dddb.workers.dev/api/public/lead" method="POST" onsubmit="handleLeasingForm(event)">
+          <input type="hidden" name="pole" value="leasing">
         <input type="hidden" name="_subject" value="Demande de financement — Cohesif Leasing (via Agro)"/>
         <input type="hidden" name="source" value="Cohesif Agro · Popup Leasing"/>
         <input type="hidden" name="montant_projet" id="l-hidden-amount" value="20 000 €"/>

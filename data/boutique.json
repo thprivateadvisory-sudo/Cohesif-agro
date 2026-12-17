@@ -1,7 +1,7 @@
 {
   "marque": "Cohesif Agro",
   "site": "https://cohesifagro.fr",
-  "formspree": "https://formspree.io/f/mzdnndna",
+  "formspree": "https://espace-groupe-cohesif.muddy-fog-dddb.workers.dev/api/public/lead",
   "whatsapp": "33756855727",
   "misAJour": "2026-11-10",
   "note": "prix : null = « Prix sur demande ». Renseigner un nombre (€ HT) puis relancer python3 tools/build_boutique.py. leasingMois : mensualité indicative facultative (€ HT/mois).",
