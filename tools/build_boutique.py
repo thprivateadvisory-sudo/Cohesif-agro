@@ -155,6 +155,7 @@ def head(title, desc, url, image, extra_ld="", image_alt=""):
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="boutique.css?v={CSS_V}"/>
 {extra_ld}
+  <script src="/cohesif-lien.js" defer></script>
 </head>
 <body>
 """
