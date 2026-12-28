@@ -3005,7 +3005,7 @@ nav.scrolled{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur
     if (/groupe cohesif|groupe|cohesif|paris|siret|filiale|pole|qui etes vous|qui sommes nous|presentation/.test(t)) {
       return chBot(
         '🏛️ <strong>Cohesif Agro</strong> est un pôle du <strong>Groupe Cohesif</strong>, groupe multi-activités fondé en 2024, dont le siège est à Paris 15e.<br><br>' +
-        'Le Groupe opère <strong>8+ pôles</strong> : Net, Commerce, Access (Immo), BTP, Auto, Énergie, Négoce, Sport.<br><br>' +
+        'Le Groupe opère <strong>10 pôles</strong> : Net, Commerce, Access (Immo), BTP, Auto, Énergie, Négoce, Sport.<br><br>' +
         'SIRET : 889 287 462 00036',
         [
           { l: '🌐 Voir le groupe', v: 'groupecohesif' },
@@ -3355,11 +3355,14 @@ document.querySelectorAll('.faq-q').forEach(function(btn){
     });
   }
 
-  // Afficher le bouton flottant après 5 secondes
-  setTimeout(function() {
+  // Afficher le bouton flottant une fois le premier écran passé (il masquait les boutons d'accueil)
+  (function() {
     var t = document.getElementById('leasing-trigger');
-    if (t) t.classList.add('show');
-  }, 5000);
+    if (!t) return;
+    function check() { t.classList.toggle('show', window.scrollY > window.innerHeight * 0.8); }
+    window.addEventListener('scroll', check, { passive: true });
+    check();
+  })();
 
   // Fermer avec Echap
   document.addEventListener('keydown', function(e) {
